@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Model weights (too large for GitHub)
+to-Upload/
+v7-kaggle-artifacts/
+v7-beta-models/
+output/
+saved_probs/
+
+# Data files
+DS/
+*.csv
+*.parquet
+*.json
+!requirements.txt
+
+# Kaggle artifacts
+kaggle/
+.kaggle/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+log.md
+
+# Temporary files
+*.tmp
+*.bak
+tmp/
+
+# Compressed files
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# TF/Keras
+checkpoints/
+saved_model/
+assets/
